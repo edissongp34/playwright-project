@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "CommonJS",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "types": ["node", "playwright"],
+    "outDir": "dist"
+  },
+  "include": [
+    "tests",
+    "pages",
+    "fixtures",
+    "utils",
+    "playwright.config.ts"
+  ],
+  "exclude": ["node_modules"]
+}
